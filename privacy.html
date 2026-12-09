@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WSL용 rclone의 Google Drive 데이터 처리, 보관 및 삭제 방법입니다.">
+  <title>개인정보처리방침 | WSL용 rclone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <nav aria-label="사이트 탐색"><a href="./">WSL용 rclone 홈</a></nav>
+    <h1>개인정보처리방침</h1>
+    <p class="effective-date">시행일 <time datetime="2026-12-10">2026년 12월 10일</time></p>
+
+    <h2>접근하는 데이터와 사용 목적</h2>
+    <p>이 개인용 앱은 운영자가 Google 로그인 화면에서 승인한 OAuth 권한으로 운영자 본인의 Google Drive에 연결합니다. 현재 rclone 설정은 Drive 전체 접근 권한을 사용합니다. 이 권한으로 파일 이름, 폴더 구조 등 메타데이터와 파일 내용에 접근할 수 있으며, 운영자가 실행한 명령에 따라 파일을 조회, 다운로드, 업로드, 수정 또는 삭제할 수 있습니다.</p>
+
+    <h2>보관 및 공유</h2>
+    <p>OAuth 토큰은 승인 후 rclone 설정 파일에 보관되며 Drive 요청을 인증하고 액세스 토큰을 갱신하는 데 사용됩니다. 파일을 복사하거나 동기화하면 데이터가 운영자가 지정한 저장 위치에 보관됩니다.</p>
+    <p>이 앱은 운영자가 실행한 파일 작업에만 Google Drive 데이터를 사용합니다. Google Drive 데이터와 OAuth 토큰을 이 안내 사이트나 별도의 앱 운영 서버로 보내지 않으며, 광고에 사용하거나 판매하지 않습니다. Google 이용자 데이터의 사용과 전송은 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+    <h2>권한 철회 및 삭제</h2>
+    <p><a href="https://myaccount.google.com/connections">Google 계정의 연결 관리</a>에서 이 앱의 접근 권한을 철회할 수 있습니다. rclone에서 해당 리모트를 삭제하면 해당 리모트의 설정과 저장된 토큰을 지울 수 있습니다. 파일 복사본은 각 저장 위치에서 별도로 삭제할 수 있습니다.</p>
+
+    <h2>안내 사이트 및 문의</h2>
+    <p>이 안내 사이트는 Google 로그인이나 Drive 연동 기능을 포함하지 않습니다. 사이트를 제공하는 GitHub Pages는 보안을 위해 방문자의 IP 주소를 기록할 수 있습니다. 문의는 <a href="https://github.com/BuggyBanana/oauth-branding">GitHub 저장소</a>에서 할 수 있습니다.</p>
+  </main>
+</body>
+</html>
